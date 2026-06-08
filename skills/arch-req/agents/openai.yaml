@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arch Req"
+  short_description: "创建按日期编号的需求分析文档并提供推荐选项和架构影响地图"
+  default_prompt: "Use $arch-req to analyze this new requirement and create a dated requirement document."

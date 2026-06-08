@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arch Read"
+  short_description: "静态阅读当前仓库代码并同步当前实现到架构文档集索引"
+  default_prompt: "Use $arch-read to read this repository and sync the current architecture docs."
