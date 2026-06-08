@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arch Work"
+  short_description: "按确认的架构决策使用TDD和简洁编码准则小步实现代码"
+  default_prompt: "Use $arch-work to implement the approved architecture decision with TDD."

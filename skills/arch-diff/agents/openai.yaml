@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arch Diff"
+  short_description: "比较目标架构与当前实现并生成带推荐理由的差异决策清单"
+  default_prompt: "Use $arch-diff to compare the target architecture with the current implementation and prepare decisions."

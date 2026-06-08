@@ -1,0 +1,10 @@
+{
+  "name": "architecture-maintainer-skills",
+  "skills": [
+    "./skills/arch-req",
+    "./skills/arch-design",
+    "./skills/arch-read",
+    "./skills/arch-diff",
+    "./skills/arch-work"
+  ]
+}
