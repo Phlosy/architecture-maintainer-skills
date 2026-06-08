@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arch Design"
+  short_description: "根据需求文档更新架构文档集和索引关系并记录设计决策"
+  default_prompt: "Use $arch-design to update the architecture docs from this requirement document."
